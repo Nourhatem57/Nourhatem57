@@ -6,16 +6,12 @@
 
 💻 Working with Python, SQL, Pandas, NumPy, and Scikit-Learn
 
-🌱 Currently learning Data Engineering, Machine Learning, and Cloud Technologies
-
 ## 🚀 Skills
 
 ### Programming Languages
 
 * Python
 * SQL
-* C
-* C++
 
 ### Data Science & Analytics
 
